@@ -289,6 +289,20 @@ export const projectsData = [
   },
   {
     featured: false,
+    icon: 'wallet',
+    badge: 'FinTech · Full Stack',
+    repoUrl: 'https://github.com/Akhilcharankumarpujari/SpendMind',
+    year: '2026 · Full Stack / Finance',
+    name: 'SpendMind — Mobile-First Expense Tracker',
+    desc: 'Production-ready, mobile-first personal finance and expense tracking web application built with Express 5, MySQL, Chart.js, and Vanilla JS (ES Modules). Features monthly budgets, date-grouped transactions, and interactive spending analytics.',
+    highlight: {
+      label: '↗ Security & Exports',
+      text: 'httpOnly JWT cookies, Helmet 9 strict CSP, Zod v4 validation, plus Excel (.xlsx) and formula-hardened CSV exports.',
+    },
+    tags: ['Node.js', 'Express 5', 'MySQL', 'Chart.js', 'Zod v4', 'JWT', 'Helmet', 'ExcelJS'],
+  },
+  {
+    featured: false,
     icon: 'brain',
     year: '2026 · AI / ML',
     name: 'CodeMind AI — Multi-Agent Coding Assistant & DSA Mentor',
@@ -301,6 +315,7 @@ export const projectsData = [
   },
   {
     featured: false,
+    wide: true,
     icon: 'lock',
     year: '2025 · Full Stack',
     name: 'College Gate Pass System',

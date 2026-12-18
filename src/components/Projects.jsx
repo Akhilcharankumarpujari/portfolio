@@ -15,15 +15,27 @@ export default function Projects() {
         {projectsData.map((project, idx) => (
           <div
             key={project.name}
-            className={`proj-card${project.featured ? ' featured' : ''} reveal${
-              !project.featured && idx % 2 === 0 ? ' reveal-d1' : ''
-            }`}
+            className={`proj-card${project.featured ? ' featured' : ''}${
+              project.wide ? ' wide' : ''
+            } reveal${!project.featured && !project.wide && idx % 2 === 0 ? ' reveal-d1' : ''}`}
           >
             <div className="proj-head">
               <div className="proj-icon">
                 <ServiceIcon name={project.icon} />
               </div>
-              {project.badge && <span className="proj-badge">{project.badge}</span>}
+              <div className="proj-head-right">
+                {project.badge && <span className="proj-badge">{project.badge}</span>}
+                {project.repoUrl && (
+                  <a
+                    href={project.repoUrl}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="proj-repo-link"
+                  >
+                    Repo ↗
+                  </a>
+                )}
+              </div>
             </div>
 
             <div className="proj-year">{project.year}</div>
