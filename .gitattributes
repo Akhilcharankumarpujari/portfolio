@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.jsx linguist-language=JavaScript
+*.js linguist-detectable=true
+*.css linguist-detectable=true
+*.html linguist-detectable=true
+public/** linguist-vendored

@@ -1,5 +1,4 @@
 import profileCutout from '../assets/profile-cutout.png';
-import profilePhoto from '../assets/profile.jpg';
 import auHackathonImg from '../assets/au_hackathon.jpg';
 import fireFightingRobotImg from '../assets/fire_fighting_robot.jpg';
 
@@ -31,7 +30,6 @@ export const personalInfo = {
   resumePath: './resume.pdf',
   resumeDownloadName: 'Akhil_Charan_Kumar_Resume.pdf',
   profileCutout,
-  profilePhoto,
   contactSubtitle:
     "I'm actively seeking AI & ML and Full-Stack Engineering opportunities. Let's talk.",
   footerTagline: '© 2026 P. Akhil Charan Kumar. Built with precision.',
@@ -76,12 +74,6 @@ export const navLinks = [
   { label: 'Certifications', href: '#certs' },
   { label: 'Projects', href: '#projects' },
   { label: 'Contact', href: '#contact' },
-];
-
-export const heroStats = [
-  { count: '10', label: 'Projects Built' },
-  { text: 'Top 8', label: 'AU Hackathon' },
-  { count: '50', label: 'Day LeetCode Streak' },
 ];
 
 export const aboutData = {
