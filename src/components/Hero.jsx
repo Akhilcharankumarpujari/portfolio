@@ -89,16 +89,6 @@ export default function Hero() {
           </div>
         </div>
       </div>
-
-      {/* BOTTOM-RIGHT 4-POINTED STAR ORNAMENT */}
-      <div className="hero-star" aria-hidden="true">
-        <svg width="28" height="28" viewBox="0 0 32 32" fill="none">
-          <path
-            d="M16 0L19.4 12.6L32 16L19.4 19.4L16 32L12.6 19.4L0 16L12.6 12.6L16 0Z"
-            fill="#F5C542"
-          />
-        </svg>
-      </div>
     </section>
   );
 }

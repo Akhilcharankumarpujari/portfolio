@@ -485,17 +485,6 @@ nav.scrolled {
   animation: greenPulse 2s ease-in-out infinite;
 }
 
-/* Bottom-Right 4-Pointed Star Ornament */
-.hero-star {
-  position: absolute;
-  bottom: 32px;
-  right: 60px;
-  z-index: 3;
-  opacity: 0.65;
-  animation: starTwinkle 4.5s ease-in-out infinite;
-  pointer-events: none;
-}
-
 .hero-social-link {
   width: 36px;
   height: 36px;
@@ -1707,18 +1696,6 @@ footer {
   }
 }
 
-@keyframes starTwinkle {
-  0%,
-  100% {
-    transform: scale(1) rotate(0deg);
-    opacity: 0.65;
-  }
-  50% {
-    transform: scale(1.12) rotate(12deg);
-    opacity: 0.9;
-  }
-}
-
 /* ── RESPONSIVE ──────────────────────────────────────── */
 @media (max-width: 1120px) {
   .hero-stage {
@@ -1850,10 +1827,6 @@ footer {
 
   .hero-badges {
     justify-content: center;
-  }
-
-  .hero-star {
-    display: none;
   }
 
   section {
